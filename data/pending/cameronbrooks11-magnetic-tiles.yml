@@ -1,0 +1,17 @@
+id: cameronbrooks11-magnetic-tiles
+name: magnetic-tiles
+type: system
+implementation:
+- software
+artifact: []
+target: []
+maturity: prototype
+status: active
+repos:
+- host: github
+  url: https://github.com/CameronBrooks11/magnetic-tiles
+links:
+  issues: https://github.com/CameronBrooks11/magnetic-tiles/issues
+  docs: ''
+tags: []
+notes: ''
