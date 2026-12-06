@@ -1,0 +1,18 @@
+id: cameronbrooks11-iso-7010-signs
+name: iso-7010-signs
+type: system
+implementation:
+- software
+artifact: []
+target: []
+maturity: prototype
+status: active
+repos:
+- host: github
+  url: https://github.com/CameronBrooks11/iso-7010-signs
+links:
+  issues: https://github.com/CameronBrooks11/iso-7010-signs/issues
+  docs: https://cameronbrooks11.github.io/iso-7010-signs/
+tags: []
+notes: 'Printable ISO 7010 safety signs: all 332, as multi-colour OpenSCAD 3MFs from
+  Wikimedia Commons artwork'
