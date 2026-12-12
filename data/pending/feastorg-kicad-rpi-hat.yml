@@ -1,0 +1,18 @@
+id: feastorg-kicad-rpi-hat
+name: KiCad-RPi-HAT
+type: system
+implementation:
+- software
+artifact: []
+target: []
+maturity: prototype
+status: active
+repos:
+- host: github
+  url: https://github.com/feastorg/KiCad-RPi-HAT
+links:
+  issues: https://github.com/feastorg/KiCad-RPi-HAT/issues
+  docs: https://feastorg.github.io/KiCad-RPi-HAT/
+tags: []
+notes: 'KiCad 10 project templates for a Raspberry Pi HAT: through-hole and SMD GPIO
+  connector variants.'
