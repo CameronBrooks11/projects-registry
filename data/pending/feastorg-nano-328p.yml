@@ -1,0 +1,17 @@
+id: feastorg-nano-328p
+name: nano-328p
+type: system
+implementation:
+- software
+artifact: []
+target: []
+maturity: prototype
+status: active
+repos:
+- host: github
+  url: https://github.com/feastorg/nano-328p
+links:
+  issues: https://github.com/feastorg/nano-328p/issues
+  docs: ''
+tags: []
+notes: Nano-format ATmega328P development board (FT231X USB-UART), designed in KiCad

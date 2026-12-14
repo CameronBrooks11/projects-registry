@@ -1,0 +1,17 @@
+id: feastorg-nano-io-shield
+name: nano-io-shield
+type: system
+implementation:
+- software
+artifact: []
+target: []
+maturity: prototype
+status: active
+repos:
+- host: github
+  url: https://github.com/feastorg/nano-io-shield
+links:
+  issues: https://github.com/feastorg/nano-io-shield/issues
+  docs: ''
+tags: []
+notes: IO breakout shield for Nano-format development boards, designed in KiCad

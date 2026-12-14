@@ -1,0 +1,17 @@
+id: feastorg-nano-4809
+name: nano-4809
+type: system
+implementation:
+- software
+artifact: []
+target: []
+maturity: prototype
+status: active
+repos:
+- host: github
+  url: https://github.com/feastorg/nano-4809
+links:
+  issues: https://github.com/feastorg/nano-4809/issues
+  docs: ''
+tags: []
+notes: Nano-format ATmega4809 development board, in development, designed in KiCad
