@@ -1,0 +1,17 @@
+id: feastorg-nano-2354b
+name: nano-2354b
+type: system
+implementation:
+- software
+artifact: []
+target: []
+maturity: prototype
+status: active
+repos:
+- host: github
+  url: https://github.com/feastorg/nano-2354b
+links:
+  issues: https://github.com/feastorg/nano-2354b/issues
+  docs: ''
+tags: []
+notes: Nano-format RP2354B development board, 3.3 V, in development, designed in KiCad

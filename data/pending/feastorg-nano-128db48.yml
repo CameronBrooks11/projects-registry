@@ -1,0 +1,17 @@
+id: feastorg-nano-128db48
+name: nano-128db48
+type: system
+implementation:
+- software
+artifact: []
+target: []
+maturity: prototype
+status: active
+repos:
+- host: github
+  url: https://github.com/feastorg/nano-128db48
+links:
+  issues: https://github.com/feastorg/nano-128db48/issues
+  docs: ''
+tags: []
+notes: Nano-format AVR128DB48 development board, in development, designed in KiCad
